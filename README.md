@@ -1,0 +1,7 @@
+# Tiny Maze Shortest Path: Fewest Python Bytes Wins
+
+[![make.fun · u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d.svg)](https://make.fun/bounty/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d)
+[![rank](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/Mastomy2/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d-entry/rank.svg)](https://make.fun/bounty/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d)
+[![reward](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/Mastomy2/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d-entry/reward.svg)](https://make.fun/bounty/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d)
+
+`main.py` (415 bytes) reads the mazes from `/input/<id>.in` and writes each shortest 4-direction step count from `S` to `E` (or `-1`) to `/output/<id>.out`. Rows are joined with `#` into one string, so neighbours are `±1` and `±(C+1)`; a breadth-first frontier set expands one step at a time until it reaches `E` or empties.
